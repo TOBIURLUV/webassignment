@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service | KLEB JEB COSMETICS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="service.css">
+</head>
+
+<body>
+    <header class="hebanner">
+        <nav class="navbar">
+            <div class="logo">
+                <h4><a href="index.html">KLEB JEB COSMETICS</a></h4>
+            </div>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div style="text-align: center; margin: 40px 0;">
+                <h2>Our Services</h2>
+                <p style="color: #4A2E35; font-family:'montserrat', sans-serif; letter-spacing: 1px;">KLEB JEB COSMETICS offers premium beauty support, expert product guidance, and personalized service to help you shop with confidence.</p>
+            </div>
+
+            <div class="row">
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-gift"></i>
+                        <h5>Product Consultation</h5>
+                        <p>Find the right fragrance and makeup products for your style and skin type.</p>
+                    </div>
+                </div>
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-truck-fast"></i>
+                        <h5>Fast Shipping</h5>
+                        <p>Enjoy reliable delivery for all perfume and beauty orders.</p>
+                    </div>
+                </div>
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-comments"></i>
+                        <h5>Customer Support</h5>
+                        <p>Get help with orders, returns, and product questions anytime.</p>
+                    </div>
+                </div>
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-heart"></i>
+                        <h5>Gift Wrapping</h5>
+                        <p>Add premium packaging to make every purchase gift-ready.</p>
+                    </div>
+                </div>
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-star"></i>
+                        <h5>Luxury Brands</h5>
+                        <p>Shop curated collections from YSL, Dior, Prada, and more.</p>
+                    </div>
+                </div>
+                <div class="col-s-12 col-m-6 col-l-4">
+                    <div class="service-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h5>Quality Guarantee</h5>
+                        <p>We ensure authentic products and a worry-free shopping experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-s-12 col-m-12 col-l-12">
+                        <div class="row">
+                            <div class="col-s-12 col-m-3 col-l-3">
+                                <div class="footer-logo">
+                                    <h5>KLEB JEB COSMETICS</h5>
+                                    <p>We make sure to provide you the best quality products and services, for your convenience.</p>
+                                </div>
+                            </div>
+                            <div class="col-s-12 col-m-3 col-l-3">
+                                <div class="footer-logo">
+                                    <h5>EXPLORE</h5>
+                                    <ul>
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="fragrance.html">Perfume</a></li>
+                                        <li><a href="cosmetics.html">Cosmetics</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-s-12 col-m-3 col-l-3">
+                                <div class="footer-logo">
+                                    <h5>WORKING HOURS</h5>
+                                    <ul>
+                                        <li>Mon-Fri</li>
+                                        <li>8:00 AM - 8:00 PM</li>
+                                        <li>Sat</li>
+                                        <li>8:00 AM - 4:00 PM</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-s-12 col-m-3 col-l-3">
+                                <div class="footer-logo">
+                                    <h5>CONTACT US</h5>
+                                    <ul>
+                                        <li><a href="mailto:klebjebcosmetics@gmail.com">Email: klebjebcosmetics@gmail.com</a></li>
+                                        <li><a href="tel:+1234567890">Phone: +1 234 567 890</a></li>
+                                        <li><a href="#">Address: 123 Beauty St, Glamour City, USA</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const menu = document.querySelector('.menu');
+        navToggle?.addEventListener('click', () => {
+            menu.classList.toggle('mobile-hidden');
+            const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', String(!expanded));
+        });
+    </script>
+</body>
+
+</html>
